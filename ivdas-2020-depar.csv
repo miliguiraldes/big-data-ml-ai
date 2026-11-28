@@ -1,0 +1,528 @@
+﻿indice_tiempo,departamento_id,departamento_nombre,indicador,indice,indice_nominal
+2020-12-01,2001,COMUNA 1,ivda_2020_depar,0.119204121,Bajo
+2020-12-01,2002,COMUNA 2,ivda_2020_depar,0.037275999,Muy Bajo
+2020-12-01,2003,COMUNA 3,ivda_2020_depar,0.051109014,Muy Bajo
+2020-12-01,2004,COMUNA 4,ivda_2020_depar,0.196520251,Medio
+2020-12-01,2005,COMUNA 5,ivda_2020_depar,0.029292848,Muy Bajo
+2020-12-01,2006,COMUNA 6,ivda_2020_depar,0.023430892,Muy Bajo
+2020-12-01,2007,COMUNA 7,ivda_2020_depar,0.163265277,Medio
+2020-12-01,2008,COMUNA 8,ivda_2020_depar,0.353246787,Muy Alto
+2020-12-01,2009,COMUNA 9,ivda_2020_depar,0.06660797,Muy Bajo
+2020-12-01,2010,COMUNA 10,ivda_2020_depar,0.03939894,Muy Bajo
+2020-12-01,2011,COMUNA 11,ivda_2020_depar,0.03362045,Muy Bajo
+2020-12-01,2012,COMUNA 12,ivda_2020_depar,0.032074054,Muy Bajo
+2020-12-01,2013,COMUNA 13,ivda_2020_depar,0.012386659,Muy Bajo
+2020-12-01,2014,COMUNA 14,ivda_2020_depar,0.01318943,Muy Bajo
+2020-12-01,2015,COMUNA 15,ivda_2020_depar,0.048883874,Muy Bajo
+2020-12-01,6007,Adolfo Alsina,ivda_2020_depar,0.090691088,Muy Bajo
+2020-12-01,6014,Adolfo Gonzales Chaves,ivda_2020_depar,0.205857799,Medio
+2020-12-01,6021,Alberti,ivda_2020_depar,0.100942062,Muy Bajo
+2020-12-01,6028,Almirante Brown,ivda_2020_depar,0.249312726,Alto
+2020-12-01,6035,Avellaneda,ivda_2020_depar,0.155009147,Bajo
+2020-12-01,6042,Ayacucho,ivda_2020_depar,0.090043441,Muy Bajo
+2020-12-01,6049,Azul,ivda_2020_depar,0.092240689,Muy Bajo
+2020-12-01,6056,Bahía Blanca,ivda_2020_depar,0.092068432,Muy Bajo
+2020-12-01,6063,Balcarce,ivda_2020_depar,0.114174888,Bajo
+2020-12-01,6070,Baradero,ivda_2020_depar,0.126828916,Bajo
+2020-12-01,6077,Arrecifes,ivda_2020_depar,0.109463694,Muy Bajo
+2020-12-01,6084,Benito Juárez,ivda_2020_depar,0.103735162,Muy Bajo
+2020-12-01,6091,Berazategui,ivda_2020_depar,0.157289497,Bajo
+2020-12-01,6098,Berisso,ivda_2020_depar,0.267961218,Muy Alto
+2020-12-01,6105,Bolívar,ivda_2020_depar,0.086580195,Muy Bajo
+2020-12-01,6112,Bragado,ivda_2020_depar,0.099918624,Muy Bajo
+2020-12-01,6119,Brandsen,ivda_2020_depar,0.193079204,Medio
+2020-12-01,6126,Campana,ivda_2020_depar,0.16547543,Medio
+2020-12-01,6134,Cañuelas,ivda_2020_depar,0.235285474,Alto
+2020-12-01,6140,Capitán Sarmiento,ivda_2020_depar,0.07309539,Muy Bajo
+2020-12-01,6147,Carlos Casares,ivda_2020_depar,0.134806106,Bajo
+2020-12-01,6154,Carlos Tejedor,ivda_2020_depar,0.170810116,Medio
+2020-12-01,6161,Carmen de Areco,ivda_2020_depar,0.137360752,Bajo
+2020-12-01,6168,Castelli,ivda_2020_depar,0.092272467,Muy Bajo
+2020-12-01,6175,Colón,ivda_2020_depar,0.111609412,Bajo
+2020-12-01,6182,Coronel de Marina Leonardo Rosales,ivda_2020_depar,0.073231363,Muy Bajo
+2020-12-01,6189,Coronel Dorrego,ivda_2020_depar,0.066793686,Muy Bajo
+2020-12-01,6196,Coronel Pringles,ivda_2020_depar,0.116979312,Bajo
+2020-12-01,6203,Coronel Suárez,ivda_2020_depar,0.096384762,Muy Bajo
+2020-12-01,6210,Chacabuco,ivda_2020_depar,0.079247762,Muy Bajo
+2020-12-01,6217,Chascomús,ivda_2020_depar,0.125880887,Bajo
+2020-12-01,6224,Chivilcoy,ivda_2020_depar,0.095139659,Muy Bajo
+2020-12-01,6231,Daireaux,ivda_2020_depar,0.108668689,Muy Bajo
+2020-12-01,6238,Dolores,ivda_2020_depar,0.137780954,Bajo
+2020-12-01,6245,Ensenada,ivda_2020_depar,0.238917325,Alto
+2020-12-01,6252,Escobar,ivda_2020_depar,0.319824739,Muy Alto
+2020-12-01,6260,Esteban Echeverría,ivda_2020_depar,0.257229197,Alto
+2020-12-01,6266,Exaltación de la Cruz,ivda_2020_depar,0.192913931,Medio
+2020-12-01,6270,Ezeiza,ivda_2020_depar,0.27957501,Muy Alto
+2020-12-01,6274,Florencio Varela,ivda_2020_depar,0.246129014,Alto
+2020-12-01,6277,Florentino Ameghino,ivda_2020_depar,0.085598086,Muy Bajo
+2020-12-01,6280,General Alvarado,ivda_2020_depar,0.111246609,Bajo
+2020-12-01,6287,General Alvear,ivda_2020_depar,0.069958132,Muy Bajo
+2020-12-01,6294,General Arenales,ivda_2020_depar,0.097562667,Muy Bajo
+2020-12-01,6301,General Belgrano,ivda_2020_depar,0.11791662,Bajo
+2020-12-01,6308,General Guido,ivda_2020_depar,0.091532186,Muy Bajo
+2020-12-01,6315,General Juan Madariaga,ivda_2020_depar,0.202356149,Medio
+2020-12-01,6322,General La Madrid,ivda_2020_depar,0.174665474,Medio
+2020-12-01,6329,General Las Heras,ivda_2020_depar,0.189265416,Medio
+2020-12-01,6336,General Lavalle,ivda_2020_depar,0.093443383,Muy Bajo
+2020-12-01,6343,General Paz,ivda_2020_depar,0.121367934,Bajo
+2020-12-01,6351,General Pinto,ivda_2020_depar,0.076520977,Muy Bajo
+2020-12-01,6357,General Pueyrredón,ivda_2020_depar,0.070597791,Muy Bajo
+2020-12-01,6364,General Rodríguez,ivda_2020_depar,0.296680554,Muy Alto
+2020-12-01,6371,General San Martín,ivda_2020_depar,0.175532048,Medio
+2020-12-01,6385,General Viamonte,ivda_2020_depar,0.14511414,Bajo
+2020-12-01,6392,General Villegas,ivda_2020_depar,0.145126302,Bajo
+2020-12-01,6399,Guaminí,ivda_2020_depar,0.139989284,Bajo
+2020-12-01,6406,Hipólito Yrigoyen,ivda_2020_depar,0.106437704,Muy Bajo
+2020-12-01,6408,Hurlingham,ivda_2020_depar,0.212841788,Alto
+2020-12-01,6410,Ituzaingó,ivda_2020_depar,0.211345324,Alto
+2020-12-01,6412,José C. Paz,ivda_2020_depar,0.374052864,Muy Alto
+2020-12-01,6413,Junín,ivda_2020_depar,0.099871555,Muy Bajo
+2020-12-01,6420,La Costa,ivda_2020_depar,0.171144556,Medio
+2020-12-01,6427,La Matanza,ivda_2020_depar,0.179224013,Medio
+2020-12-01,6434,Lanús,ivda_2020_depar,0.139788457,Bajo
+2020-12-01,6441,La Plata,ivda_2020_depar,0.168673501,Medio
+2020-12-01,6448,Laprida,ivda_2020_depar,0.117807832,Bajo
+2020-12-01,6455,Las Flores,ivda_2020_depar,0.118733325,Bajo
+2020-12-01,6462,Leandro N. Alem,ivda_2020_depar,0.112846158,Bajo
+2020-12-01,6469,Lincoln,ivda_2020_depar,0.117302497,Bajo
+2020-12-01,6476,Lobería,ivda_2020_depar,0.062772231,Muy Bajo
+2020-12-01,6483,Lobos,ivda_2020_depar,0.195819448,Medio
+2020-12-01,6490,Lomas de Zamora,ivda_2020_depar,0.236231939,Alto
+2020-12-01,6497,Luján,ivda_2020_depar,0.212606362,Alto
+2020-12-01,6505,Magdalena,ivda_2020_depar,0.097194791,Muy Bajo
+2020-12-01,6511,Maipú,ivda_2020_depar,0.185476952,Medio
+2020-12-01,6515,Malvinas Argentinas,ivda_2020_depar,0.326468143,Muy Alto
+2020-12-01,6518,Mar Chiquita,ivda_2020_depar,0.149758854,Bajo
+2020-12-01,6525,Marcos Paz,ivda_2020_depar,0.186552471,Medio
+2020-12-01,6532,Mercedes,ivda_2020_depar,0.169363499,Medio
+2020-12-01,6539,Merlo,ivda_2020_depar,0.283172204,Muy Alto
+2020-12-01,6547,Monte,ivda_2020_depar,0.0917992,Muy Bajo
+2020-12-01,6553,Monte Hermoso,ivda_2020_depar,0.109913681,Muy Bajo
+2020-12-01,6560,Moreno,ivda_2020_depar,0.28251225,Muy Alto
+2020-12-01,6568,Morón,ivda_2020_depar,0.100998715,Muy Bajo
+2020-12-01,6574,Navarro,ivda_2020_depar,0.128897844,Bajo
+2020-12-01,6581,Necochea,ivda_2020_depar,0.10326157,Muy Bajo
+2020-12-01,6588,9 de Julio,ivda_2020_depar,0.107563503,Muy Bajo
+2020-12-01,6595,Olavarría,ivda_2020_depar,0.143316195,Bajo
+2020-12-01,6602,Patagones,ivda_2020_depar,0.172614939,Medio
+2020-12-01,6609,Pehuajó,ivda_2020_depar,0.155838382,Bajo
+2020-12-01,6616,Pellegrini,ivda_2020_depar,0.089892877,Muy Bajo
+2020-12-01,6623,Pergamino,ivda_2020_depar,0.16996278,Medio
+2020-12-01,6630,Pila,ivda_2020_depar,0.061679876,Muy Bajo
+2020-12-01,6638,Pilar,ivda_2020_depar,0.326213384,Muy Alto
+2020-12-01,6644,Pinamar,ivda_2020_depar,0.213773469,Alto
+2020-12-01,6648,Presidente Perón,ivda_2020_depar,0.362786132,Muy Alto
+2020-12-01,6651,Puán,ivda_2020_depar,0.088647519,Muy Bajo
+2020-12-01,6655,Punta Indio,ivda_2020_depar,0.129967581,Bajo
+2020-12-01,6658,Quilmes,ivda_2020_depar,0.173472892,Medio
+2020-12-01,6665,Ramallo,ivda_2020_depar,0.087757458,Muy Bajo
+2020-12-01,6672,Rauch,ivda_2020_depar,0.058374532,Muy Bajo
+2020-12-01,6679,Rivadavia,ivda_2020_depar,0.085702476,Muy Bajo
+2020-12-01,6686,Rojas,ivda_2020_depar,0.093693822,Muy Bajo
+2020-12-01,6693,Roque Pérez,ivda_2020_depar,0.125288475,Bajo
+2020-12-01,6700,Saavedra,ivda_2020_depar,0.057181333,Muy Bajo
+2020-12-01,6707,Saladillo,ivda_2020_depar,0.088754427,Muy Bajo
+2020-12-01,6714,Salto,ivda_2020_depar,0.127032069,Bajo
+2020-12-01,6721,Salliqueló,ivda_2020_depar,0.096335304,Muy Bajo
+2020-12-01,6728,San Andrés de Giles,ivda_2020_depar,0.167903953,Medio
+2020-12-01,6735,San Antonio de Areco,ivda_2020_depar,0.172798773,Medio
+2020-12-01,6742,San Cayetano,ivda_2020_depar,0.090953675,Muy Bajo
+2020-12-01,6749,San Fernando,ivda_2020_depar,0.174133718,Medio
+2020-12-01,6756,San Isidro,ivda_2020_depar,0.109617138,Muy Bajo
+2020-12-01,6760,San Miguel,ivda_2020_depar,0.28399592,Muy Alto
+2020-12-01,6763,San Nicolás,ivda_2020_depar,0.066319964,Muy Bajo
+2020-12-01,6770,San Pedro,ivda_2020_depar,0.209076344,Alto
+2020-12-01,6778,San Vicente,ivda_2020_depar,0.275011509,Muy Alto
+2020-12-01,6784,Suipacha,ivda_2020_depar,0.179215943,Medio
+2020-12-01,6791,Tandil,ivda_2020_depar,0.10314157,Muy Bajo
+2020-12-01,6798,Tapalqué,ivda_2020_depar,0.112432676,Bajo
+2020-12-01,6805,Tigre,ivda_2020_depar,0.25130195,Alto
+2020-12-01,6812,Tordillo,ivda_2020_depar,0.154718205,Bajo
+2020-12-01,6819,Tornquist,ivda_2020_depar,0.070592718,Muy Bajo
+2020-12-01,6826,Trenque Lauquen,ivda_2020_depar,0.06792196,Muy Bajo
+2020-12-01,6833,Tres Arroyos,ivda_2020_depar,0.103130838,Muy Bajo
+2020-12-01,6840,Tres de Febrero,ivda_2020_depar,0.0829644,Muy Bajo
+2020-12-01,6847,Tres Lomas,ivda_2020_depar,0.15314204,Bajo
+2020-12-01,6854,25 de Mayo,ivda_2020_depar,0.142574698,Bajo
+2020-12-01,6861,Vicente López,ivda_2020_depar,0.058862427,Muy Bajo
+2020-12-01,6868,Villa Gesell,ivda_2020_depar,0.202624609,Medio
+2020-12-01,6875,Villarino,ivda_2020_depar,0.200025357,Medio
+2020-12-01,6882,Zárate,ivda_2020_depar,0.198098574,Medio
+2020-12-01,10007,Ambato,ivda_2020_depar,0.137269611,Bajo
+2020-12-01,10014,Ancasti,ivda_2020_depar,0.260084347,Alto
+2020-12-01,10021,Andalgalá,ivda_2020_depar,0.234059595,Alto
+2020-12-01,10028,Antofagasta de la Sierra,ivda_2020_depar,0.317788173,Muy Alto
+2020-12-01,10035,Belén,ivda_2020_depar,0.217925107,Alto
+2020-12-01,10042,Capayán,ivda_2020_depar,0.192489326,Medio
+2020-12-01,10049,Capital,ivda_2020_depar,0.153399465,Bajo
+2020-12-01,10056,El Alto,ivda_2020_depar,0.190233398,Medio
+2020-12-01,10063,Fray Mamerto Esquiú,ivda_2020_depar,0.149643933,Bajo
+2020-12-01,10070,La Paz,ivda_2020_depar,0.202918723,Medio
+2020-12-01,10077,Paclín,ivda_2020_depar,0.120403754,Bajo
+2020-12-01,10084,Pomán,ivda_2020_depar,0.166597249,Medio
+2020-12-01,10091,Santa María,ivda_2020_depar,0.224005346,Alto
+2020-12-01,10098,Santa Rosa,ivda_2020_depar,0.206629201,Medio
+2020-12-01,10105,Tinogasta,ivda_2020_depar,0.226999134,Alto
+2020-12-01,10112,Valle Viejo,ivda_2020_depar,0.241059043,Alto
+2020-12-01,14007,Calamuchita,ivda_2020_depar,0.193682774,Medio
+2020-12-01,14014,Capital,ivda_2020_depar,0.150835665,Bajo
+2020-12-01,14021,Colón,ivda_2020_depar,0.201479885,Medio
+2020-12-01,14028,Cruz del Eje,ivda_2020_depar,0.248472817,Alto
+2020-12-01,14035,General Roca,ivda_2020_depar,0.192118773,Medio
+2020-12-01,14042,General San Martín,ivda_2020_depar,0.142853653,Bajo
+2020-12-01,14049,Ischilín,ivda_2020_depar,0.234576068,Alto
+2020-12-01,14056,Juárez Celman,ivda_2020_depar,0.120774106,Bajo
+2020-12-01,14063,Marcos Juárez,ivda_2020_depar,0.142357239,Bajo
+2020-12-01,14070,Minas,ivda_2020_depar,0.212982188,Alto
+2020-12-01,14077,Pocho,ivda_2020_depar,0.266168797,Alto
+2020-12-01,14084,Presidente Roque Sáenz Peña,ivda_2020_depar,0.20899774,Medio
+2020-12-01,14091,Punilla,ivda_2020_depar,0.215127514,Alto
+2020-12-01,14098,Río Cuarto,ivda_2020_depar,0.107602744,Muy Bajo
+2020-12-01,14105,Río Primero,ivda_2020_depar,0.22910109,Alto
+2020-12-01,14112,Río Seco,ivda_2020_depar,0.251539888,Alto
+2020-12-01,14119,Río Segundo,ivda_2020_depar,0.165825125,Medio
+2020-12-01,14126,San Alberto,ivda_2020_depar,0.209747419,Alto
+2020-12-01,14133,San Javier,ivda_2020_depar,0.202613373,Medio
+2020-12-01,14140,San Justo,ivda_2020_depar,0.148765773,Bajo
+2020-12-01,14147,Santa María,ivda_2020_depar,0.166576593,Medio
+2020-12-01,14154,Sobremonte,ivda_2020_depar,0.259531209,Alto
+2020-12-01,14161,Tercero Arriba,ivda_2020_depar,0.123307716,Bajo
+2020-12-01,14168,Totoral,ivda_2020_depar,0.203157973,Medio
+2020-12-01,14175,Tulumba,ivda_2020_depar,0.218272155,Alto
+2020-12-01,14182,Unión,ivda_2020_depar,0.146134589,Bajo
+2020-12-01,18007,Bella Vista,ivda_2020_depar,0.204616916,Medio
+2020-12-01,18014,Berón de Astrada,ivda_2020_depar,0.185806411,Medio
+2020-12-01,18021,Capital,ivda_2020_depar,0.232712834,Alto
+2020-12-01,18028,Concepción,ivda_2020_depar,0.38015522,Muy Alto
+2020-12-01,18035,Curuzú Cuatiá,ivda_2020_depar,0.197512955,Medio
+2020-12-01,18042,Empedrado,ivda_2020_depar,0.335655453,Muy Alto
+2020-12-01,18049,Esquina,ivda_2020_depar,0.25952727,Alto
+2020-12-01,18056,General Alvear,ivda_2020_depar,0.185717533,Medio
+2020-12-01,18063,General Paz,ivda_2020_depar,0.248706407,Alto
+2020-12-01,18070,Goya,ivda_2020_depar,0.204122899,Medio
+2020-12-01,18077,Itatí,ivda_2020_depar,0.190992142,Medio
+2020-12-01,18084,Ituzaingó,ivda_2020_depar,0.172546613,Medio
+2020-12-01,18091,Lavalle,ivda_2020_depar,0.205384772,Medio
+2020-12-01,18098,Mburucuyá,ivda_2020_depar,0.244262207,Alto
+2020-12-01,18105,Mercedes,ivda_2020_depar,0.168805085,Medio
+2020-12-01,18112,Monte Caseros,ivda_2020_depar,0.10072276,Muy Bajo
+2020-12-01,18119,Paso de los Libres,ivda_2020_depar,0.220369157,Alto
+2020-12-01,18126,Saladas,ivda_2020_depar,0.22596665,Alto
+2020-12-01,18133,San Cosme,ivda_2020_depar,0.21975,Alto
+2020-12-01,18140,San Luis del Palmar,ivda_2020_depar,0.258500411,Alto
+2020-12-01,18147,San Martín,ivda_2020_depar,0.17570659,Medio
+2020-12-01,18154,San Miguel,ivda_2020_depar,0.250481922,Alto
+2020-12-01,18161,San Roque,ivda_2020_depar,0.236245556,Alto
+2020-12-01,18168,Santo Tomé,ivda_2020_depar,0.157299815,Bajo
+2020-12-01,18175,Sauce,ivda_2020_depar,0.186265579,Medio
+2020-12-01,22007,Almirante Brown,ivda_2020_depar,0.356979972,Muy Alto
+2020-12-01,22014,Bermejo,ivda_2020_depar,0.220820999,Alto
+2020-12-01,22021,Comandante Fernández,ivda_2020_depar,0.263026593,Alto
+2020-12-01,22028,Chacabuco,ivda_2020_depar,0.254256028,Alto
+2020-12-01,22036,12 de Octubre,ivda_2020_depar,0.380382936,Muy Alto
+2020-12-01,22039,2 de Abril,ivda_2020_depar,0.321370649,Muy Alto
+2020-12-01,22043,Fray Justo Santa María de Oro,ivda_2020_depar,0.358854944,Muy Alto
+2020-12-01,22049,General Belgrano,ivda_2020_depar,0.341117072,Muy Alto
+2020-12-01,22056,General Donovan,ivda_2020_depar,0.241717275,Alto
+2020-12-01,22063,General Güemes,ivda_2020_depar,0.396898937,Muy Alto
+2020-12-01,22070,Independencia,ivda_2020_depar,0.361322148,Muy Alto
+2020-12-01,22077,Libertad,ivda_2020_depar,0.156027582,Bajo
+2020-12-01,22084,Libertador General San Martín,ivda_2020_depar,0.269371656,Muy Alto
+2020-12-01,22091,Maipú,ivda_2020_depar,0.400120096,Muy Alto
+2020-12-01,22098,Mayor Luis J. Fontana,ivda_2020_depar,0.257884721,Alto
+2020-12-01,22105,9 de Julio,ivda_2020_depar,0.280561074,Muy Alto
+2020-12-01,22112,O'Higgins,ivda_2020_depar,0.24938213,Alto
+2020-12-01,22119,Presidencia de la Plaza,ivda_2020_depar,0.226967101,Alto
+2020-12-01,22126,1º de Mayo,ivda_2020_depar,0.263571701,Alto
+2020-12-01,22133,Quitilipi,ivda_2020_depar,0.293105968,Muy Alto
+2020-12-01,22140,San Fernando,ivda_2020_depar,0.233600066,Alto
+2020-12-01,22147,San Lorenzo,ivda_2020_depar,0.301118926,Muy Alto
+2020-12-01,22154,Sargento Cabral,ivda_2020_depar,0.268110801,Muy Alto
+2020-12-01,22161,Tapenagá,ivda_2020_depar,0.182435084,Medio
+2020-12-01,22168,25 de Mayo,ivda_2020_depar,0.375118996,Muy Alto
+2020-12-01,26007,Biedma,ivda_2020_depar,0.103396138,Muy Bajo
+2020-12-01,26014,Cushamen,ivda_2020_depar,0.16021209,Bajo
+2020-12-01,26021,Escalante,ivda_2020_depar,0.090320178,Muy Bajo
+2020-12-01,26028,Florentino Ameghino,ivda_2020_depar,0.103081978,Muy Bajo
+2020-12-01,26035,Futaleufú,ivda_2020_depar,0.104073138,Muy Bajo
+2020-12-01,26042,Gaiman,ivda_2020_depar,0.146119122,Bajo
+2020-12-01,26049,Gastre,ivda_2020_depar,0.171550513,Medio
+2020-12-01,26056,Languiñeo,ivda_2020_depar,0.146578383,Bajo
+2020-12-01,26063,Mártires,ivda_2020_depar,0.190808396,Medio
+2020-12-01,26070,Paso de Indios,ivda_2020_depar,0.133102055,Bajo
+2020-12-01,26077,Rawson,ivda_2020_depar,0.096966387,Muy Bajo
+2020-12-01,26084,Río Senguer,ivda_2020_depar,0.171499042,Medio
+2020-12-01,26091,Sarmiento,ivda_2020_depar,0.079550862,Muy Bajo
+2020-12-01,26098,Tehuelches,ivda_2020_depar,0.177619607,Medio
+2020-12-01,26105,Telsen,ivda_2020_depar,0.144973529,Bajo
+2020-12-01,30008,Colón,ivda_2020_depar,0.090385998,Muy Bajo
+2020-12-01,30015,Concordia,ivda_2020_depar,0.158236415,Bajo
+2020-12-01,30021,Diamante,ivda_2020_depar,0.120679415,Bajo
+2020-12-01,30028,Federación,ivda_2020_depar,0.088611092,Muy Bajo
+2020-12-01,30035,Federal,ivda_2020_depar,0.152711527,Bajo
+2020-12-01,30042,Feliciano,ivda_2020_depar,0.165951303,Medio
+2020-12-01,30049,Gualeguay,ivda_2020_depar,0.120337726,Bajo
+2020-12-01,30056,Gualeguaychú,ivda_2020_depar,0.0900381,Muy Bajo
+2020-12-01,30063,Islas del Ibicuy,ivda_2020_depar,0.164226885,Medio
+2020-12-01,30070,La Paz,ivda_2020_depar,0.164458788,Medio
+2020-12-01,30077,Nogoyá,ivda_2020_depar,0.104875729,Muy Bajo
+2020-12-01,30084,Paraná,ivda_2020_depar,0.140238646,Bajo
+2020-12-01,30088,San Salvador,ivda_2020_depar,0.086510981,Muy Bajo
+2020-12-01,30091,Tala,ivda_2020_depar,0.133623637,Bajo
+2020-12-01,30098,Uruguay,ivda_2020_depar,0.108231076,Muy Bajo
+2020-12-01,30105,Victoria,ivda_2020_depar,0.152994588,Bajo
+2020-12-01,30113,Villaguay,ivda_2020_depar,0.130485173,Bajo
+2020-12-01,34007,Bermejo,ivda_2020_depar,0.416257211,Muy Alto
+2020-12-01,34014,Formosa,ivda_2020_depar,0.214510318,Alto
+2020-12-01,34021,Laishi,ivda_2020_depar,0.260992951,Alto
+2020-12-01,34028,Matacos,ivda_2020_depar,0.534788693,Muy Alto
+2020-12-01,34035,Patiño,ivda_2020_depar,0.376270138,Muy Alto
+2020-12-01,34042,Pilagás,ivda_2020_depar,0.268500698,Muy Alto
+2020-12-01,34049,Pilcomayo,ivda_2020_depar,0.253803874,Alto
+2020-12-01,34056,Pirané,ivda_2020_depar,0.311667672,Muy Alto
+2020-12-01,34063,Ramón Lista,ivda_2020_depar,0.618364471,Muy Alto
+2020-12-01,38007,Cochinoca,ivda_2020_depar,0.341786795,Muy Alto
+2020-12-01,38014,El Carmen,ivda_2020_depar,0.232101991,Alto
+2020-12-01,38021,Dr. Manuel Belgrano,ivda_2020_depar,0.208392105,Medio
+2020-12-01,38028,Humahuaca,ivda_2020_depar,0.292936143,Muy Alto
+2020-12-01,38035,Ledesma,ivda_2020_depar,0.206009125,Medio
+2020-12-01,38042,Palpalá,ivda_2020_depar,0.180781999,Medio
+2020-12-01,38049,Rinconada,ivda_2020_depar,0.389966062,Muy Alto
+2020-12-01,38056,San Antonio,ivda_2020_depar,0.289051363,Muy Alto
+2020-12-01,38063,San Pedro,ivda_2020_depar,0.231147542,Alto
+2020-12-01,38070,Santa Bárbara,ivda_2020_depar,0.233512569,Alto
+2020-12-01,38077,Santa Catalina,ivda_2020_depar,0.327370596,Muy Alto
+2020-12-01,38084,Susques,ivda_2020_depar,0.368114503,Muy Alto
+2020-12-01,38094,Tilcara,ivda_2020_depar,0.298401352,Muy Alto
+2020-12-01,38098,Tumbaya,ivda_2020_depar,0.266841892,Muy Alto
+2020-12-01,38105,Valle Grande,ivda_2020_depar,0.262344,Alto
+2020-12-01,38112,Yavi,ivda_2020_depar,0.249177486,Alto
+2020-12-01,42007,Atreucó,ivda_2020_depar,0.089243352,Muy Bajo
+2020-12-01,42014,Caleu Caleu,ivda_2020_depar,0.150094373,Bajo
+2020-12-01,42021,Capital,ivda_2020_depar,0.097031364,Muy Bajo
+2020-12-01,42028,Catriló,ivda_2020_depar,0.147576087,Bajo
+2020-12-01,42035,Conhelo,ivda_2020_depar,0.207752888,Medio
+2020-12-01,42042,Curacó,ivda_2020_depar,0.121474945,Bajo
+2020-12-01,42049,Chalileo,ivda_2020_depar,0.334458848,Muy Alto
+2020-12-01,42056,Chapaleufú,ivda_2020_depar,0.088851467,Muy Bajo
+2020-12-01,42063,Chical Co,ivda_2020_depar,0.257671789,Alto
+2020-12-01,42070,Guatraché,ivda_2020_depar,0.129770115,Bajo
+2020-12-01,42077,Hucal,ivda_2020_depar,0.131839993,Bajo
+2020-12-01,42084,Lihuel Calel,ivda_2020_depar,0.110352845,Muy Bajo
+2020-12-01,42091,Limay Mahuida,ivda_2020_depar,0.185240327,Medio
+2020-12-01,42098,Loventué,ivda_2020_depar,0.197779891,Medio
+2020-12-01,42105,Maracó,ivda_2020_depar,0.098898515,Muy Bajo
+2020-12-01,42112,Puelén,ivda_2020_depar,0.138417748,Bajo
+2020-12-01,42119,Quemú Quemú,ivda_2020_depar,0.163011505,Medio
+2020-12-01,42126,Rancul,ivda_2020_depar,0.191655094,Medio
+2020-12-01,42133,Realicó,ivda_2020_depar,0.119006557,Bajo
+2020-12-01,42140,Toay,ivda_2020_depar,0.167508405,Medio
+2020-12-01,42147,Trenel,ivda_2020_depar,0.09178568,Muy Bajo
+2020-12-01,42154,Utracán,ivda_2020_depar,0.176805825,Medio
+2020-12-01,46007,Arauco,ivda_2020_depar,0.218427546,Alto
+2020-12-01,46014,Capital,ivda_2020_depar,0.114975401,Bajo
+2020-12-01,46021,Castro Barros,ivda_2020_depar,0.081357703,Muy Bajo
+2020-12-01,46028,Coronel Felipe Varela,ivda_2020_depar,0.243863659,Alto
+2020-12-01,46035,Chamical,ivda_2020_depar,0.138521441,Bajo
+2020-12-01,46042,Chilecito,ivda_2020_depar,0.146398067,Bajo
+2020-12-01,46049,Famatina,ivda_2020_depar,0.197495799,Medio
+2020-12-01,46056,General Angel V. Peñaloza,ivda_2020_depar,0.18203539,Medio
+2020-12-01,46063,General Belgrano,ivda_2020_depar,0.278894395,Muy Alto
+2020-12-01,46070,General Juan F. Quiroga,ivda_2020_depar,0.19053649,Medio
+2020-12-01,46077,General Lamadrid,ivda_2020_depar,0.087235668,Muy Bajo
+2020-12-01,46084,General Ocampo,ivda_2020_depar,0.269350246,Muy Alto
+2020-12-01,46091,General San Martín,ivda_2020_depar,0.405970294,Muy Alto
+2020-12-01,46098,Vinchina,ivda_2020_depar,0.233539059,Alto
+2020-12-01,46105,Independencia,ivda_2020_depar,0.234914671,Alto
+2020-12-01,46112,Rosario Vera Peñaloza,ivda_2020_depar,0.264354656,Alto
+2020-12-01,46119,San Blas de los Sauces,ivda_2020_depar,0.227387012,Alto
+2020-12-01,46126,Sanagasta,ivda_2020_depar,0.23780447,Alto
+2020-12-01,50007,Capital,ivda_2020_depar,0.105247067,Muy Bajo
+2020-12-01,50014,General Alvear,ivda_2020_depar,0.149109951,Bajo
+2020-12-01,50021,Godoy Cruz,ivda_2020_depar,0.09668699,Muy Bajo
+2020-12-01,50028,Guaymallén,ivda_2020_depar,0.110806928,Bajo
+2020-12-01,50035,Junín,ivda_2020_depar,0.122671226,Bajo
+2020-12-01,50042,La Paz,ivda_2020_depar,0.193121382,Medio
+2020-12-01,50049,Las Heras,ivda_2020_depar,0.133511889,Bajo
+2020-12-01,50056,Lavalle,ivda_2020_depar,0.186790426,Medio
+2020-12-01,50063,Luján de Cuyo,ivda_2020_depar,0.135731035,Bajo
+2020-12-01,50070,Maipú,ivda_2020_depar,0.127497787,Bajo
+2020-12-01,50077,Malargüe,ivda_2020_depar,0.175265327,Medio
+2020-12-01,50084,Rivadavia,ivda_2020_depar,0.138861364,Bajo
+2020-12-01,50091,San Carlos,ivda_2020_depar,0.163825216,Medio
+2020-12-01,50098,San Martín,ivda_2020_depar,0.148163655,Bajo
+2020-12-01,50105,San Rafael,ivda_2020_depar,0.136140024,Bajo
+2020-12-01,50112,Santa Rosa,ivda_2020_depar,0.171255025,Medio
+2020-12-01,50119,Tunuyán,ivda_2020_depar,0.168079399,Medio
+2020-12-01,50126,Tupungato,ivda_2020_depar,0.182690888,Medio
+2020-12-01,54007,Apóstoles,ivda_2020_depar,0.281462675,Muy Alto
+2020-12-01,54014,Cainguás,ivda_2020_depar,0.281097338,Muy Alto
+2020-12-01,54014,Cainguás,ivda_2020_depar,0.240937914,Muy Alto
+2020-12-01,54021,Candelaria,ivda_2020_depar,0.296195321,Alto
+2020-12-01,54028,Capital,ivda_2020_depar,0.25025859,Alto
+2020-12-01,54035,Concepción,ivda_2020_depar,0.260985959,Alto
+2020-12-01,54042,Eldorado,ivda_2020_depar,0.256528178,Muy Alto
+2020-12-01,54049,General Manuel Belgrano,ivda_2020_depar,0.431766944,Muy Alto
+2020-12-01,54056,Guaraní,ivda_2020_depar,0.353381116,Muy Alto
+2020-12-01,54063,Iguazú,ivda_2020_depar,0.342938801,Muy Alto
+2020-12-01,54070,Leandro N. Alem,ivda_2020_depar,0.26891146,Alto
+2020-12-01,54077,Libertador General San Martín,ivda_2020_depar,0.227898081,Muy Alto
+2020-12-01,54084,Montecarlo,ivda_2020_depar,0.306973163,Alto
+2020-12-01,54091,Oberá,ivda_2020_depar,0.258679889,Muy Alto
+2020-12-01,54098,San Ignacio,ivda_2020_depar,0.319269768,Alto
+2020-12-01,54105,San Javier,ivda_2020_depar,0.253444819,Muy Alto
+2020-12-01,54112,San Pedro,ivda_2020_depar,0.37190146,Muy Alto
+2020-12-01,54119,25 de Mayo,ivda_2020_depar,0.272016805,Medio
+2020-12-01,58007,Aluminé,ivda_2020_depar,0.187734178,Bajo
+2020-12-01,58014,Añelo,ivda_2020_depar,0.141966788,Alto
+2020-12-01,58021,Catán Lil,ivda_2020_depar,0.237361784,Medio
+2020-12-01,58028,Collón Curá,ivda_2020_depar,0.166721263,Bajo
+2020-12-01,58035,Confluencia,ivda_2020_depar,0.126424674,Medio
+2020-12-01,58042,Chos Malal,ivda_2020_depar,0.201666562,Bajo
+2020-12-01,58049,Huiliches,ivda_2020_depar,0.156387819,Bajo
+2020-12-01,58056,Lácar,ivda_2020_depar,0.114086719,Medio
+2020-12-01,58063,Loncopué,ivda_2020_depar,0.180950539,Bajo
+2020-12-01,58070,Los Lagos,ivda_2020_depar,0.159254627,Medio
+2020-12-01,58077,Minas,ivda_2020_depar,0.166671977,Medio
+2020-12-01,58084,Ñorquín,ivda_2020_depar,0.190948498,Bajo
+2020-12-01,58091,Pehuenches,ivda_2020_depar,0.127924776,Bajo
+2020-12-01,58098,Picún Leufú,ivda_2020_depar,0.128278673,Bajo
+2020-12-01,58105,Picunches,ivda_2020_depar,0.135539793,Bajo
+2020-12-01,58112,Zapala,ivda_2020_depar,0.136103367,Muy Bajo
+2020-12-01,62007,Adolfo Alsina,ivda_2020_depar,0.10543672,Muy Bajo
+2020-12-01,62014,Avellaneda,ivda_2020_depar,0.109533721,Medio
+2020-12-01,62021,Bariloche,ivda_2020_depar,0.17104874,Bajo
+2020-12-01,62028,Conesa,ivda_2020_depar,0.130640232,Muy Alto
+2020-12-01,62035,El Cuy,ivda_2020_depar,0.356658932,Bajo
+2020-12-01,62042,General Roca,ivda_2020_depar,0.162275515,Medio
+2020-12-01,62049,9 de julio,ivda_2020_depar,0.186360576,Alto
+2020-12-01,62056,Ñorquincó,ivda_2020_depar,0.222834737,Bajo
+2020-12-01,62063,Pichi Mahuida,ivda_2020_depar,0.118741923,Bajo
+2020-12-01,62070,Pilcaniyeu,ivda_2020_depar,0.143053995,Muy Bajo
+2020-12-01,62077,San Antonio,ivda_2020_depar,0.099218928,Bajo
+2020-12-01,62084,Valcheta,ivda_2020_depar,0.130378576,Bajo
+2020-12-01,62091,25 de Mayo,ivda_2020_depar,0.160047797,Alto
+2020-12-01,66007,Anta,ivda_2020_depar,0.237857201,Muy Alto
+2020-12-01,66014,Cachi,ivda_2020_depar,0.294673132,Medio
+2020-12-01,66021,Cafayate,ivda_2020_depar,0.178970653,Medio
+2020-12-01,66028,Capital,ivda_2020_depar,0.204064891,Alto
+2020-12-01,66035,Cerrillos,ivda_2020_depar,0.235735134,Alto
+2020-12-01,66042,Chicoana,ivda_2020_depar,0.221203416,Medio
+2020-12-01,66049,General Güemes,ivda_2020_depar,0.170766532,Muy Alto
+2020-12-01,66056,General José de San Martín,ivda_2020_depar,0.323706418,Muy Alto
+2020-12-01,66056,General José de San Martín,ivda_2020_depar,0.307480927,Muy Alto
+2020-12-01,66063,Guachipas,ivda_2020_depar,0.329954054,Muy Alto
+2020-12-01,66070,Iruya,ivda_2020_depar,0.358151885,Alto
+2020-12-01,66077,La Caldera,ivda_2020_depar,0.272850444,Muy Alto
+2020-12-01,66084,La Candelaria,ivda_2020_depar,0.257498966,Muy Alto
+2020-12-01,66091,La Poma,ivda_2020_depar,0.375395909,Muy Alto
+2020-12-01,66098,La Viña,ivda_2020_depar,0.302027898,Alto
+2020-12-01,66105,Los Andes,ivda_2020_depar,0.383455334,Muy Alto
+2020-12-01,66112,Metán,ivda_2020_depar,0.260550371,Muy Alto
+2020-12-01,66119,Molinos,ivda_2020_depar,0.424074692,Muy Alto
+2020-12-01,66126,Orán,ivda_2020_depar,0.289046308,Alto
+2020-12-01,66133,Rivadavia,ivda_2020_depar,0.487900229,Alto
+2020-12-01,66140,Rosario de la Frontera,ivda_2020_depar,0.220632503,Muy Alto
+2020-12-01,66147,Rosario de Lerma,ivda_2020_depar,0.238028319,Muy Alto
+2020-12-01,66154,San Carlos,ivda_2020_depar,0.280902774,Alto
+2020-12-01,66161,Santa Victoria,ivda_2020_depar,0.373963644,Alto
+2020-12-01,70007,Albardón,ivda_2020_depar,0.228542074,Alto
+2020-12-01,70014,Angaco,ivda_2020_depar,0.259996933,Bajo
+2020-12-01,70021,Calingasta,ivda_2020_depar,0.219051726,Medio
+2020-12-01,70028,Capital,ivda_2020_depar,0.114196057,Alto
+2020-12-01,70035,Caucete,ivda_2020_depar,0.192950569,Medio
+2020-12-01,70042,Chimbas,ivda_2020_depar,0.245373039,Muy Alto
+2020-12-01,70049,Iglesia,ivda_2020_depar,0.205521635,Medio
+2020-12-01,70056,Jáchal,ivda_2020_depar,0.297187771,Alto
+2020-12-01,70063,9 de Julio,ivda_2020_depar,0.19525503,Alto
+2020-12-01,70070,Pocito,ivda_2020_depar,0.255377102,Medio
+2020-12-01,70077,Rawson,ivda_2020_depar,0.234559886,Medio
+2020-12-01,70084,Rivadavia,ivda_2020_depar,0.19801456,Medio
+2020-12-01,70091,San Martín,ivda_2020_depar,0.184238146,Muy Alto
+2020-12-01,70098,Santa Lucía,ivda_2020_depar,0.180274113,Muy Alto
+2020-12-01,70105,Sarmiento,ivda_2020_depar,0.269314698,Alto
+2020-12-01,70112,Ullum,ivda_2020_depar,0.328850295,Muy Alto
+2020-12-01,70119,Valle Fértil,ivda_2020_depar,0.265865133,Alto
+2020-12-01,70126,25 de Mayo,ivda_2020_depar,0.303319989,Medio
+2020-12-01,70133,Zonda,ivda_2020_depar,0.233698226,Alto
+2020-12-01,74007,Ayacucho,ivda_2020_depar,0.207825741,Medio
+2020-12-01,74014,Belgrano,ivda_2020_depar,0.210266151,Medio
+2020-12-01,74021,Coronel Pringles,ivda_2020_depar,0.19947181,Bajo
+2020-12-01,74028,Chacabuco,ivda_2020_depar,0.171155943,Medio
+2020-12-01,74035,General Pedernera,ivda_2020_depar,0.128630862,Bajo
+2020-12-01,74042,Gobernador Dupuy,ivda_2020_depar,0.176918136,Muy Bajo
+2020-12-01,74049,Junín,ivda_2020_depar,0.162361511,Muy Alto
+2020-12-01,74056,La Capital,ivda_2020_depar,0.099675446,Muy Bajo
+2020-12-01,74063,Libertador General San Martín,ivda_2020_depar,0.29428197,Muy Bajo
+2020-12-01,78007,Corpen Aike,ivda_2020_depar,0.062830089,Muy Bajo
+2020-12-01,78014,Deseado,ivda_2020_depar,0.092136826,Muy Bajo
+2020-12-01,78021,Güer Aike,ivda_2020_depar,0.084891693,Muy Bajo
+2020-12-01,78028,Lago Argentino,ivda_2020_depar,0.087897184,Muy Bajo
+2020-12-01,78035,Lago Buenos Aires,ivda_2020_depar,0.089607574,Muy Bajo
+2020-12-01,78042,Magallanes,ivda_2020_depar,0.082352413,Muy Bajo
+2020-12-01,78049,Río Chico,ivda_2020_depar,0.066973958,Muy Bajo
+2020-12-01,82007,Belgrano,ivda_2020_depar,0.108710012,Muy Bajo
+2020-12-01,82014,Caseros,ivda_2020_depar,0.073059235,Bajo
+2020-12-01,82021,Castellanos,ivda_2020_depar,0.080742344,Alto
+2020-12-01,82028,Constitución,ivda_2020_depar,0.115712874,Muy Bajo
+2020-12-01,82035,Garay,ivda_2020_depar,0.221549342,Bajo
+2020-12-01,82042,General López,ivda_2020_depar,0.081469963,Muy Bajo
+2020-12-01,82049,General Obligado,ivda_2020_depar,0.152161699,Bajo
+2020-12-01,82056,Iriondo,ivda_2020_depar,0.076477215,Muy Bajo
+2020-12-01,82063,La Capital,ivda_2020_depar,0.134444446,Alto
+2020-12-01,82070,Las Colonias,ivda_2020_depar,0.062374727,Bajo
+2020-12-01,82077,9 de Julio,ivda_2020_depar,0.26241787,Medio
+2020-12-01,82084,Rosario,ivda_2020_depar,0.137167391,Alto
+2020-12-01,82091,San Cristóbal,ivda_2020_depar,0.203164527,Bajo
+2020-12-01,82098,San Javier,ivda_2020_depar,0.226094342,Bajo
+2020-12-01,82105,San Jerónimo,ivda_2020_depar,0.127328437,Bajo
+2020-12-01,82112,San Justo,ivda_2020_depar,0.121860197,Bajo
+2020-12-01,82119,San Lorenzo,ivda_2020_depar,0.116378013,Medio
+2020-12-01,82126,San Martín,ivda_2020_depar,0.137748928,Muy Alto
+2020-12-01,82133,Vera,ivda_2020_depar,0.202887402,Muy Alto
+2020-12-01,86007,Aguirre,ivda_2020_depar,0.284511952,Muy Alto
+2020-12-01,86014,Alberdi,ivda_2020_depar,0.378017048,Muy Alto
+2020-12-01,86021,Atamisqui,ivda_2020_depar,0.485971398,Muy Alto
+2020-12-01,86028,Avellaneda,ivda_2020_depar,0.388120027,Muy Alto
+2020-12-01,86035,Banda,ivda_2020_depar,0.292118024,Muy Alto
+2020-12-01,86042,Belgrano,ivda_2020_depar,0.276370485,Muy Alto
+2020-12-01,86049,Capital,ivda_2020_depar,0.272544666,Alto
+2020-12-01,86056,Copo,ivda_2020_depar,0.337527479,Muy Alto
+2020-12-01,86063,Choya,ivda_2020_depar,0.241469523,Muy Alto
+2020-12-01,86070,Figueroa,ivda_2020_depar,0.434118056,Muy Alto
+2020-12-01,86077,General Taboada,ivda_2020_depar,0.403082646,Muy Alto
+2020-12-01,86084,Guasayán,ivda_2020_depar,0.284728766,Muy Alto
+2020-12-01,86091,Jiménez,ivda_2020_depar,0.30078576,Muy Alto
+2020-12-01,86098,Juan F. Ibarra,ivda_2020_depar,0.298498964,Muy Alto
+2020-12-01,86105,Loreto,ivda_2020_depar,0.359900515,Muy Alto
+2020-12-01,86112,Mitre,ivda_2020_depar,0.327866497,Muy Alto
+2020-12-01,86119,Moreno,ivda_2020_depar,0.384928241,Muy Alto
+2020-12-01,86126,Ojo de Agua,ivda_2020_depar,0.346462428,Muy Alto
+2020-12-01,86133,Pellegrini,ivda_2020_depar,0.363959695,Alto
+2020-12-01,86140,Quebrachos,ivda_2020_depar,0.36062063,Medio
+2020-12-01,86147,Río Hondo,ivda_2020_depar,0.257525984,Muy Alto
+2020-12-01,86154,Rivadavia,ivda_2020_depar,0.170776722,Muy Alto
+2020-12-01,86161,Robles,ivda_2020_depar,0.375904458,Muy Alto
+2020-12-01,86168,Salavina,ivda_2020_depar,0.371120651,Muy Alto
+2020-12-01,86175,San Martín,ivda_2020_depar,0.400698528,Muy Alto
+2020-12-01,86182,Sarmiento,ivda_2020_depar,0.499221555,Alto
+2020-12-01,86189,Silípica,ivda_2020_depar,0.295609785,Muy Alto
+2020-12-01,90007,Burruyacú,ivda_2020_depar,0.249743771,Alto
+2020-12-01,90014,Cruz Alta,ivda_2020_depar,0.307487111,Alto
+2020-12-01,90021,Chicligasta,ivda_2020_depar,0.221564843,Muy Alto
+2020-12-01,90028,Famaillá,ivda_2020_depar,0.261249567,Medio
+2020-12-01,90035,Graneros,ivda_2020_depar,0.293009087,Alto
+2020-12-01,90042,Juan B. Alberdi,ivda_2020_depar,0.202613704,Alto
+2020-12-01,90049,La Cocha,ivda_2020_depar,0.25249779,Alto
+2020-12-01,90056,Leales,ivda_2020_depar,0.24225638,Alto
+2020-12-01,90063,Lules,ivda_2020_depar,0.266631599,Alto
+2020-12-01,90070,Monteros,ivda_2020_depar,0.240336771,Alto
+2020-12-01,90077,Río Chico,ivda_2020_depar,0.242008967,Alto
+2020-12-01,90084,Capital,ivda_2020_depar,0.248917066,Alto
+2020-12-01,90091,Simoca,ivda_2020_depar,0.248379915,Alto
+2020-12-01,90098,Tafí del Valle,ivda_2020_depar,0.254061896,Muy Alto
+2020-12-01,90105,Tafí Viejo,ivda_2020_depar,0.240012455,Alto
+2020-12-01,90112,Trancas,ivda_2020_depar,0.302797207,Bajo
+2020-12-01,90119,Yerba Buena,ivda_2020_depar,0.221823472,Muy Bajo
+2020-12-01,94007,Río Grande,ivda_2020_depar,0.117933973,Bajo
+2020-12-01,94014,Ushuaia,ivda_2020_depar,0.095274001,Muy Bajo
